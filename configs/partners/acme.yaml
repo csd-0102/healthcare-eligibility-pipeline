@@ -1,0 +1,17 @@
+partner_code: ACME
+
+file:
+  path: data/acme.txt
+  delimiter: "|"
+
+schema:
+  column_mapping:
+    MBI: external_id
+    FNAME: first_name
+    LNAME: last_name
+    DOB: dob
+    EMAIL: email
+    PHONE: phone
+
+transformations:
+  dob_format: "%m/%d/%Y"

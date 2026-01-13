@@ -1,0 +1,17 @@
+partner_code: BETTERCARE
+
+file:
+  path: data/bettercare.csv
+  delimiter: ","
+
+schema:
+  column_mapping:
+    subscriber_id: external_id
+    first_name: first_name
+    last_name: last_name
+    date_of_birth: dob
+    email: email
+    phone: phone
+
+transformations:
+  dob_format: "%Y-%m-%d"
